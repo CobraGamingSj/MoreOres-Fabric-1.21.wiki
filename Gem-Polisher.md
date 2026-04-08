@@ -1,13 +1,13 @@
-# 🧼 How to Use the **Gem Polisher** (MoreOres+)
+# 🧼 How to Use the **Gem Purifier** (MoreOres+)
 
-The **Gem Polisher** is a special machine that refines raw gems into polished versions using energy!
+The **Gem Purifier** is a special machine that refines raw gems into polished versions using energy!
 
 ---
 
 ## 🔧 How to Use
 
 ### 🪓 Step 1: Place the Block
-- Craft and place the **Gem Polisher** on the ground.
+- Craft and place the **Gem Purifier** on the ground.
 
 ### ⚡ Step 2: Power it with Energy
 - Insert an **Energy Ingot** or Energy Block.
