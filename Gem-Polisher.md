@@ -9,9 +9,10 @@ The **Gem Purifier** is a special machine that refines raw gems into polished ve
 ### 🪓 Step 1: Place the Block
 - Craft and place the **Gem Purifier** on the ground.
 
-### ⚡ Step 2: Power it with Energy
+### ⚡ Step 2: Power it with Energy and fill Water
 - Insert an **Energy Ingot** or Energy Block.
 - You can also **power it with Redstone** to enable advanced features like speed boosting.
+- Also, put an Water Bucket to fill Water upto 1000/10000 milliBuckets.
 
 ### 💎 Step 3: Insert Raw Gems
 - Put **Raw Sapphire**, **Raw Green Sapphire**, or other polishable items into the input slot.
